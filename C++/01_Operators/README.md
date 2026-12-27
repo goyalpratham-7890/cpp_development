@@ -1,2 +1,2 @@
-# OPEERATORS IN C++
+# OPERATORS IN C++
 This folder contains types of operators in C++
